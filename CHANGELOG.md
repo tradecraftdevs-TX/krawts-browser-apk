@@ -1,0 +1,19 @@
+# Novedades — Krawts Browser
+
+## 0.3.4 (2026-12-24)
+- Navegación más rápida y ligera, con una descarga más pequeña.
+- Nuevo **Modo Ligero** con 3 niveles para celulares y tabletas más viejas o lentas (el modo Normal conserva todas las funciones).
+- **Mantener en el navegador:** evita redirecciones molestas hacia apps externas.
+- **Modo App para redes sociales:** oculta la barra de dirección al bajar y limpia avisos repetitivos.
+
+## 0.3.3 (2026-12-23)
+- **Pantalla limpia** en YouTube para ocultar textos, subtítulos y botones encima del video con un toque.
+- Acceso rápido de **Calidad** para abrir Shorts como video normal.
+- Ajustes visuales en los botones de la pantalla de inicio.
+
+## 0.3.2 (2026-12-23)
+- Aviso automático de actualizaciones al abrir la app y botón manual en Ajustes.
+- Botón de **Inicio** en la barra de navegación y mejora del botón Atrás en Android.
+
+## 0.3.1 (2026-12-23)
+- Mejoras de estabilidad para el audio en segundo plano con la pantalla apagada.
