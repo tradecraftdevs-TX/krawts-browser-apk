@@ -1,5 +1,9 @@
 # Novedades — Krawts Browser
 
+## 0.3.5 (2026-12-24)
+- Mejoras en la barra inferior.
+- Mejoras generales de rendimiento y estabilidad.
+
 ## 0.3.4 (2026-12-24)
 - Navegación más rápida y ligera, con una descarga más pequeña.
 - Nuevo **Modo Ligero** con 3 niveles para celulares y tabletas más viejas o lentas (el modo Normal conserva todas las funciones).
