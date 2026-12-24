@@ -1,5 +1,10 @@
 # Novedades — Krawts Browser
 
+## 0.3.6 (2026-12-24)
+- Nuevo botón **Compartir Krawts Browser** en el menú y en Ajustes para compartir la app con su enlace de descarga.
+- Mejor compatibilidad del APK con más celulares e instaladores.
+- Mejoras generales de rendimiento y estabilidad.
+
 ## 0.3.5 (2026-12-24)
 - Mejoras en la barra inferior.
 - Mejoras generales de rendimiento y estabilidad.
