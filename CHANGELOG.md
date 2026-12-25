@@ -1,5 +1,11 @@
 # Novedades — Krawts Browser
 
+## 0.3.10 (2026-12-25)
+- Carga de páginas más rápida y ligera.
+- Motor de bloqueo de anuncios optimizado.
+- Las listas de bloqueo se actualizan automáticamente al cambiar el nivel de protección y en instalaciones nuevas.
+- Nueva sección **Sitios bloqueados** en Ajustes.
+
 ## 0.3.9 (2026-12-25)
 - Bloqueo de anuncios reforzado en sitios de video.
 - Limpieza automática de caché al abrir la app.
