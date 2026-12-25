@@ -1,5 +1,11 @@
 # Novedades — Krawts Browser
 
+## 0.3.7 (2026-12-25)
+- AdBlock inicia más rápido.
+- Limpieza automática de la caché al encender AdBlock.
+- Actualización automática de la lista de anuncios en segundo plano.
+- Mejoras en la barra inferior.
+
 ## 0.3.6 (2026-12-24)
 - Nuevo botón **Compartir Krawts Browser** en el menú y en Ajustes para compartir la app con su enlace de descarga.
 - Mejor compatibilidad del APK con más celulares e instaladores.
