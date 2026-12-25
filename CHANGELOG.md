@@ -1,7 +1,7 @@
 # Novedades — Krawts Browser
 
 ## 0.3.8 (2026-12-25)
-- El AdBlock ahora funciona como en Brave: siempre encendido y sin necesitar VPN.
+- La función de AdBlock ya está siempre activa sin necesitar VPN.
 - Nuevo botón de VPN separado en la parte superior.
 - Mejor ajuste visual en la pantalla de inicio.
 
