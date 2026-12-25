@@ -1,5 +1,10 @@
 # Novedades — Krawts Browser
 
+## 0.3.9 (2026-12-25)
+- Bloqueo de anuncios reforzado en sitios de video.
+- Limpieza automática de caché al abrir la app.
+- Nuevo Modo Wi-Fi lento para navegar más rápido en conexiones lentas.
+
 ## 0.3.8 (2026-12-25)
 - La función de AdBlock ya está siempre activa sin necesitar VPN.
 - Nuevo botón de VPN separado en la parte superior.
