@@ -1,5 +1,8 @@
 # Novedades — Krawts Browser
 
+## 0.3.11 (2026-12-26)
+- Limpieza de permisos innecesarios para una instalación más segura y ligera.
+
 ## 0.3.10 (2026-12-25)
 - Carga de páginas más rápida y ligera.
 - Motor de bloqueo de anuncios optimizado.
