@@ -1,5 +1,9 @@
 # Novedades — Krawts Browser
 
+## 0.3.14 (2026-12-26)
+- Mejoras de estabilidad en la interfaz al abrir el teclado o usar pantalla completa.
+- Correcciones menores.
+
 ## 0.3.13 (2026-12-26)
 - Nuevo paquete de la aplicación con una instalación más compatible y limpia.
 - Anuncios patrocinados integrados en la barra del navegador.
