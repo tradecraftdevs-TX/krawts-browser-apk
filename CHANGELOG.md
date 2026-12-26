@@ -1,5 +1,8 @@
 # Novedades — Krawts Browser
 
+## 0.3.12 (2026-12-26)
+- Versión más limpia y ligera sin módulos externos innecesarios para mejorar compatibilidad e instalación.
+
 ## 0.3.11 (2026-12-26)
 - Limpieza de permisos innecesarios para una instalación más segura y ligera.
 
