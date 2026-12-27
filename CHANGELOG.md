@@ -1,5 +1,9 @@
 # Novedades — Krawts Browser
 
+## 0.3.16 (2026-12-26)
+- Mejoras de inicialización y estabilidad en la barra inferior del navegador, mejor compatibilidad con teléfonos, tablets y Android TV.
+- Initialization and stability improvements for the browser bottom bar, with improved compatibility across phones, tablets, and Android TV.
+
 ## 0.3.15 (2026-12-26)
 - Simplificación y mayor estabilidad en la barra inferior del navegador.
 
