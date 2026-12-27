@@ -1,5 +1,29 @@
 # Novedades — Krawts Browser
 
+## 0.3.18 (2026-12-26)
+
+## Español
+- Arranque y carga de páginas más rápidos, con una caché que se conserva y tiene un límite de tamaño.
+- La barra inferior se oculta al desplazarte sin mover el contenido de la página.
+- Se quitó la barra de búsqueda duplicada de la pantalla de inicio.
+- Bloqueo de anuncios más rápido, con reglas visuales propias para cada sitio.
+- Corrección de descargas que fallaban al guardar partidas o archivos en algunos sitios.
+- Nueva opción para elegir cada cuánto se limpia la caché automáticamente.
+- Las pestañas en segundo plano liberan memoria, y puedes cambiar de pestaña deslizando la barra inferior.
+- Sugerencias de marcadores e historial mientras escribes en la barra de dirección.
+- El Modo Ligero se ajusta solo la primera vez que abres la app, sin cambiar una elección que ya hayas hecho.
+
+## English
+- Faster startup and page loading, with a saved cache that has a size limit.
+- The bottom bar hides as you scroll without shifting the page content.
+- Removed the duplicate search bar from the home screen.
+- Faster ad blocking, with visual rules for each site.
+- Fixed downloads that failed when saving games or files on some sites.
+- New option to choose how often the cache is cleared automatically.
+- Background tabs free up memory, and you can switch tabs by swiping the bottom bar.
+- Bookmark and history suggestions while you type in the address bar.
+- Lite Mode adjusts itself the first time you open the app, without changing a choice you already made.
+
 ## 0.3.17 (2026-12-26)
 - Actualizaciones obligatorias: cuando hay una versión nueva, la app pide actualizarla con dos opciones, descargar e instalar la actualización o abrir la página oficial de descarga en otro navegador.
 - La app comprueba que la copia instalada sea la original.
