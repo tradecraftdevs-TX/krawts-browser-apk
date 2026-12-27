@@ -1,5 +1,13 @@
 # Novedades — Krawts Browser
 
+## 0.3.17 (2026-12-26)
+- Actualizaciones obligatorias: cuando hay una versión nueva, la app pide actualizarla con dos opciones, descargar e instalar la actualización o abrir la página oficial de descarga en otro navegador.
+- La app comprueba que la copia instalada sea la original.
+- Corrección en descargas de sitios que validan la página de origen del enlace.
+- Mandatory updates: when a new version is available, the app asks to update with two options, download and install the update or open the official download page in another browser.
+- The app checks that the installed copy is the original one.
+- Fixed downloads on sites that validate the link's originating page.
+
 ## 0.3.16 (2026-12-26)
 - Mejoras de inicialización y estabilidad en la barra inferior del navegador, mejor compatibilidad con teléfonos, tablets y Android TV.
 - Initialization and stability improvements for the browser bottom bar, with improved compatibility across phones, tablets, and Android TV.
