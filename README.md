@@ -1,5 +1,9 @@
 # Krawts Browser — Descargas
 
+<p align="center">
+  <img src="logo.png" alt="Krawts Browser" width="220">
+</p>
+
 ¡Bienvenido! Aquí puedes descargar **Krawts Browser**, el navegador rápido y privado para Android de **TradeCraft Devs**.
 
 ## ¿Qué es Krawts Browser?
@@ -21,7 +25,7 @@
 
 ## Cómo instalar en Android
 
-1. Descarga el archivo `Krawts Browser.apk` desde la última versión.
+1. Descarga el archivo `Krawts.Browser.apk` desde la última versión.
 2. Abre el archivo descargado en tu teléfono o tableta.
 3. Si Android lo pide, permite instalar apps desde esa fuente.
 4. Toca **Instalar** y luego **Abrir**.
@@ -30,4 +34,6 @@ Para actualizar, instala la nueva versión encima de la anterior o usa el aviso 
 
 ---
 
-© TradeCraft Devs
+Created by TradeCraft Devs LLC
+
+© TradeCraft Devs LLC. All rights reserved.
